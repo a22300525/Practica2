@@ -1,7 +1,12 @@
-import { Routes } from '@angular/router';
-import { Catalogo } from './components/catalogo/catalogo';
-export const routes: Routes = [
-    {  path:'',component:Catalogo},
 
-    {path:'**',redirectTo:''},
+import { Routes } from '@angular/router';
+import { CatalogoComponent } from './components/catalogo/catalogo';
+import { CarritoComponent } from './components/carrito/carrito';
+
+export const routes: Routes = [
+  { path: '', component: CatalogoComponent },
+  { path: 'carrito', component: CarritoComponent },
+  { path: '**', redirectTo: '' },
 ];
+
+
